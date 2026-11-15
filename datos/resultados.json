@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-14T22:41:02Z",
- "huella": "61152715e2bd4662b8cc9757f87a848046f71f05543399728567f43027fd8039",
+ "actualizado": "2026-11-15T23:05:18Z",
+ "huella": "05f7920be33851c60a5f8cc92dc93660e95bb8f81993186a773eee4e67f75f31",
  "equipos": {
   "primer-equipo": {
    "competicion": "2026/2027 TERCERA FEB",
@@ -12,10 +12,10 @@
       "texto": "CB ARTÉS - SA TINTINA CB ES CASTELL MENORCA",
       "local": "CB ARTÉS",
       "visitante": "SA TINTINA CB ES CASTELL MENORCA",
-      "resultado": null,
+      "resultado": "71-78",
       "fecha": "15/11/2026",
       "hora": "12:15",
-      "campo": "PAVELLO ESPORTIU D'ARTES. BARCELONA, S/N (Artés)"
+      "campo": null
      },
      {
       "texto": "MONBUS - CB IGUALADA - LA PARRÓQUIA - BÁSQUET SAMÁ",
@@ -57,19 +57,19 @@
       "texto": "OCA GLOBAL C.B. SALOU - SANDÁ C.B. L´HOSPITALET",
       "local": "OCA GLOBAL C.B. SALOU",
       "visitante": "SANDÁ C.B. L´HOSPITALET",
-      "resultado": null,
+      "resultado": "91-93",
       "fecha": "15/11/2026",
       "hora": "17:30",
-      "campo": "Pabellón Centre Salou. Calle Milá, n°3 (Salou)"
+      "campo": null
      },
      {
       "texto": "SUPERMERCADOS DISKONT - CB CIUTADELLA PONENT - C.B.ROSER",
       "local": "SUPERMERCADOS DISKONT - CB CIUTADELLA PONENT",
       "visitante": "C.B.ROSER",
-      "resultado": null,
+      "resultado": "69-57",
       "fecha": "15/11/2026",
       "hora": "12:00",
-      "campo": "PAVELLÓ MUNICIPAL D'ESPORTS DE CIUTADELLA (PISTA 1. CAMI VELL S/N (Ciutadella de Menorca)"
+      "campo": null
      }
     ]
    },
@@ -145,13 +145,13 @@
     {
      "pos": 1,
      "equipo": "OCA GLOBAL C.B. SALOU",
-     "pj": 6,
+     "pj": 7,
      "pg": 6,
-     "pp": 0,
-     "pf": 524,
-     "pc": 360,
-     "pts": 12,
-     "dif": "+6"
+     "pp": 1,
+     "pf": 615,
+     "pc": 453,
+     "pts": 13,
+     "dif": "-1"
     },
     {
      "pos": 2,
@@ -189,35 +189,35 @@
     {
      "pos": 5,
      "equipo": "SANDÁ C.B. L´HOSPITALET",
-     "pj": 5,
-     "pg": 3,
+     "pj": 6,
+     "pg": 4,
      "pp": 2,
-     "pf": 417,
-     "pc": 376,
-     "pts": 8,
-     "dif": "+1"
+     "pf": 510,
+     "pc": 467,
+     "pts": 10,
+     "dif": "+2"
     },
     {
      "pos": 6,
      "equipo": "SUPERMERCADOS DISKONT - CB CIUTADELLA PONENT",
-     "pj": 5,
-     "pg": 3,
+     "pj": 6,
+     "pg": 4,
      "pp": 2,
-     "pf": 371,
-     "pc": 356,
-     "pts": 8,
-     "dif": "+1"
+     "pf": 440,
+     "pc": 413,
+     "pts": 10,
+     "dif": "+2"
     },
     {
      "pos": 7,
      "equipo": "SA TINTINA CB ES CASTELL MENORCA",
-     "pj": 6,
-     "pg": 3,
+     "pj": 7,
+     "pg": 4,
      "pp": 3,
-     "pf": 547,
-     "pc": 505,
-     "pts": 9,
-     "dif": "-1"
+     "pf": 625,
+     "pc": 576,
+     "pts": 11,
+     "dif": "+1"
     },
     {
      "pos": 8,
@@ -277,24 +277,24 @@
     {
      "pos": 13,
      "equipo": "CB ARTÉS",
-     "pj": 6,
+     "pj": 7,
      "pg": 1,
-     "pp": 5,
-     "pf": 404,
-     "pc": 493,
-     "pts": 7,
-     "dif": "-3"
+     "pp": 6,
+     "pf": 475,
+     "pc": 571,
+     "pts": 8,
+     "dif": "-4"
     },
     {
      "pos": 14,
      "equipo": "C.B.ROSER",
-     "pj": 6,
+     "pj": 7,
      "pg": 0,
-     "pp": 6,
-     "pf": 429,
-     "pc": 537,
-     "pts": 6,
-     "dif": "-6"
+     "pp": 7,
+     "pf": 486,
+     "pc": 606,
+     "pts": 7,
+     "dif": "-7"
     }
    ],
    "club": "BARBASTRO",
@@ -304,93 +304,43 @@
    "competicion": "2026/2027 Segunda Aragonesa Masculina",
    "grupo": "Primera Fase Grupo 03",
    "jornada": {
-    "titulo": "Jornada 4 08/11/2026",
-    "partidos": [
-     {
-      "texto": "C.B. VALDEFIERRO - CD SAN LAZARO",
-      "local": "C.B. VALDEFIERRO",
-      "visitante": "CD SAN LAZARO",
-      "resultado": "26-76",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "FC VADORREY IBERIA - SUNS DE VIA AUGUSTA",
-      "local": "FC VADORREY IBERIA",
-      "visitante": "SUNS DE VIA AUGUSTA",
-      "resultado": "51-77",
-      "fecha": "08/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "DOCTOR AZUA B - POLIDEPORTIVO SAN AGUSTIN",
-      "local": "DOCTOR AZUA B",
-      "visitante": "POLIDEPORTIVO SAN AGUSTIN",
-      "resultado": "35-72",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "MAMIS BC - IREMAR BARBASTRO",
-      "local": "MAMIS BC",
-      "visitante": "IREMAR BARBASTRO",
-      "resultado": "103-61",
-      "fecha": "08/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "BLACK LIONS B - BASKET SOBRARBE",
-      "local": "BLACK LIONS B",
-      "visitante": "BASKET SOBRARBE",
-      "resultado": "76-81",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     }
-    ]
-   },
-   "proxima": {
-    "titulo": "Próxima Jornada 5 15/11/2026",
+    "titulo": "Jornada 5 15/11/2026",
     "partidos": [
      {
       "texto": "CD SAN LAZARO - BASKET SOBRARBE",
       "local": "CD SAN LAZARO",
       "visitante": "BASKET SOBRARBE",
-      "resultado": null,
+      "resultado": "74-36",
       "fecha": "15/11/2026",
       "hora": null,
-      "campo": "PAB. TENERIAS. Pº ECHEGARAY Y CABALLERO (Zaragoza)"
+      "campo": null
      },
      {
       "texto": "IREMAR BARBASTRO - BLACK LIONS B",
       "local": "IREMAR BARBASTRO",
       "visitante": "BLACK LIONS B",
-      "resultado": null,
+      "resultado": "60-80",
       "fecha": "14/11/2026",
       "hora": null,
-      "campo": "PAB. ANGEL ORUS. PLAZA MAYOR (Barbastro)"
+      "campo": null
      },
      {
       "texto": "POLIDEPORTIVO SAN AGUSTIN - MAMIS BC",
       "local": "POLIDEPORTIVO SAN AGUSTIN",
       "visitante": "MAMIS BC",
-      "resultado": null,
+      "resultado": "71-77",
       "fecha": "15/11/2026",
       "hora": null,
-      "campo": "POLIDEPORTIVO SAN AGUSTIN. PASEO ROSALES, S/N (Zaragoza)"
+      "campo": null
      },
      {
       "texto": "EL EQUIPO DE JAVI - DOCTOR AZUA B",
       "local": "EL EQUIPO DE JAVI",
       "visitante": "DOCTOR AZUA B",
-      "resultado": null,
+      "resultado": "70-66",
       "fecha": "15/11/2026",
       "hora": null,
-      "campo": "PAB SANTO DOMINGO. Pº ECHEGARAY Y CABALLERO, S/N (Zaragoza)"
+      "campo": null
      },
      {
       "texto": "C.B. VALDEFIERRO - FC VADORREY IBERIA",
@@ -403,20 +353,103 @@
      }
     ]
    },
+   "proxima": {
+    "titulo": "Próxima Jornada 6 22/11/2026",
+    "partidos": [
+     {
+      "texto": "FC VADORREY IBERIA - CD SAN LAZARO",
+      "local": "FC VADORREY IBERIA",
+      "visitante": "CD SAN LAZARO",
+      "resultado": null,
+      "fecha": "22/11/2026",
+      "hora": null,
+      "campo": "PAB. TENERIAS. Pº ECHEGARAY Y CABALLERO, S/N (Zaragoza)"
+     },
+     {
+      "texto": "DOCTOR AZUA B - SUNS DE VIA AUGUSTA",
+      "local": "DOCTOR AZUA B",
+      "visitante": "SUNS DE VIA AUGUSTA",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": "DOCTOR AZUA. PEDRO III ELGRANDE, 4 (Zaragoza)"
+     },
+     {
+      "texto": "MAMIS BC - EL EQUIPO DE JAVI",
+      "local": "MAMIS BC",
+      "visitante": "EL EQUIPO DE JAVI",
+      "resultado": null,
+      "fecha": "22/11/2026",
+      "hora": null,
+      "campo": "PAB. SANTO DOMINGO. Pº ECHEGARAY Y CABALLERO (Zaragoza)"
+     },
+     {
+      "texto": "BLACK LIONS B - POLIDEPORTIVO SAN AGUSTIN",
+      "local": "BLACK LIONS B",
+      "visitante": "POLIDEPORTIVO SAN AGUSTIN",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": "PAB. CESAR AUGUSTO. ASIN Y PALACIOS, S/N (Zaragoza)"
+     },
+     {
+      "texto": "BASKET SOBRARBE - IREMAR BARBASTRO",
+      "local": "BASKET SOBRARBE",
+      "visitante": "IREMAR BARBASTRO",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": "PAB. BOLTAÑA. DESCONOCIDA (Boltaña)"
+     }
+    ]
+   },
    "clasificacion": [
     {
      "pos": 1,
      "equipo": "CD SAN LAZARO",
-     "pj": 4,
-     "pg": 3,
+     "pj": 5,
+     "pg": 4,
      "pp": 1,
-     "pf": 295,
-     "pc": 212,
-     "pts": 7,
-     "dif": "+2"
+     "pf": 369,
+     "pc": 248,
+     "pts": 9,
+     "dif": "+3"
     },
     {
      "pos": 2,
+     "equipo": "EL EQUIPO DE JAVI",
+     "pj": 4,
+     "pg": 4,
+     "pp": 0,
+     "pf": 302,
+     "pc": 252,
+     "pts": 8,
+     "dif": "+4"
+    },
+    {
+     "pos": 3,
+     "equipo": "BLACK LIONS B",
+     "pj": 5,
+     "pg": 3,
+     "pp": 2,
+     "pf": 367,
+     "pc": 333,
+     "pts": 8,
+     "dif": "+1"
+    },
+    {
+     "pos": 4,
+     "equipo": "POLIDEPORTIVO SAN AGUSTIN",
+     "pj": 4,
+     "pg": 3,
+     "pp": 1,
+     "pf": 329,
+     "pc": 203,
+     "pts": 7,
+     "dif": "-1"
+    },
+    {
+     "pos": 5,
      "equipo": "SUNS DE VIA AUGUSTA",
      "pj": 4,
      "pg": 3,
@@ -427,84 +460,62 @@
      "dif": "+3"
     },
     {
-     "pos": 3,
-     "equipo": "POLIDEPORTIVO SAN AGUSTIN",
-     "pj": 3,
-     "pg": 3,
-     "pp": 0,
-     "pf": 258,
-     "pc": 126,
-     "pts": 6,
-     "dif": "+3"
-    },
-    {
-     "pos": 4,
-     "equipo": "BLACK LIONS B",
-     "pj": 4,
-     "pg": 2,
-     "pp": 2,
-     "pf": 287,
-     "pc": 273,
-     "pts": 6,
-     "dif": "-2"
-    },
-    {
-     "pos": 5,
-     "equipo": "DOCTOR AZUA B",
-     "pj": 4,
-     "pg": 2,
-     "pp": 2,
-     "pf": 222,
-     "pc": 279,
-     "pts": 6,
-     "dif": "-1"
-    },
-    {
      "pos": 6,
-     "equipo": "BASKET SOBRARBE",
-     "pj": 3,
+     "equipo": "MAMIS BC",
+     "pj": 5,
      "pg": 2,
-     "pp": 1,
-     "pf": 219,
-     "pc": 213,
-     "pts": 5,
+     "pp": 3,
+     "pf": 382,
+     "pc": 358,
+     "pts": 7,
      "dif": "+2"
     },
     {
      "pos": 7,
-     "equipo": "MAMIS BC",
-     "pj": 4,
-     "pg": 1,
+     "equipo": "DOCTOR AZUA B",
+     "pj": 5,
+     "pg": 2,
      "pp": 3,
-     "pf": 305,
-     "pc": 287,
-     "pts": 5,
-     "dif": "+1"
+     "pf": 288,
+     "pc": 349,
+     "pts": 7,
+     "dif": "-2"
     },
     {
      "pos": 8,
-     "equipo": "EL EQUIPO DE JAVI",
-     "pj": 2,
+     "equipo": "BASKET SOBRARBE",
+     "pj": 4,
      "pg": 2,
-     "pp": 0,
-     "pf": 160,
-     "pc": 127,
-     "pts": 4,
-     "dif": "+2"
+     "pp": 2,
+     "pf": 255,
+     "pc": 287,
+     "pts": 6,
+     "dif": "-1"
     },
     {
      "pos": 9,
      "equipo": "IREMAR BARBASTRO",
-     "pj": 3,
+     "pj": 4,
      "pg": 1,
-     "pp": 2,
-     "pf": 193,
-     "pc": 224,
-     "pts": 4,
-     "dif": "-2"
+     "pp": 3,
+     "pf": 253,
+     "pc": 304,
+     "pts": 5,
+     "dif": "-3"
     },
     {
      "pos": 10,
+     "equipo": "C.B. VALDEFIERRO",
+     "pj": 4,
+     "pg": 0,
+     "pp": 4,
+     "pf": 183,
+     "pc": 307,
+     "pts": 4,
+     "dif": "-4"
+    },
+    {
+     "pos": 11,
      "equipo": "FC VADORREY IBERIA",
      "pj": 4,
      "pg": 0,
@@ -513,17 +524,6 @@
      "pc": 344,
      "pts": 4,
      "dif": "-4"
-    },
-    {
-     "pos": 11,
-     "equipo": "C.B. VALDEFIERRO",
-     "pj": 3,
-     "pg": 0,
-     "pp": 3,
-     "pf": 124,
-     "pc": 235,
-     "pts": 3,
-     "dif": "-3"
     }
    ],
    "club": "BARBASTRO",
@@ -533,63 +533,22 @@
    "competicion": "2026/2027 Tercera Aragonesa Femenina",
    "grupo": "Primera Fase Grupo 02",
    "jornada": {
-    "titulo": "Jornada 3 08/11/2026",
-    "partidos": [
-     {
-      "texto": "CB VALDEFIERRO - WIYOB BARBASTRO",
-      "local": "CB VALDEFIERRO",
-      "visitante": "WIYOB BARBASTRO",
-      "resultado": "40-26",
-      "fecha": "08/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "DOMINICOS - BASKET LUPUS SFC",
-      "local": "DOMINICOS",
-      "visitante": "BASKET LUPUS SFC",
-      "resultado": "50-27",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "CB FUENTES - CBA-ESTO SE MUEVE",
-      "local": "CB FUENTES",
-      "visitante": "CBA-ESTO SE MUEVE",
-      "resultado": "31-55",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "BAJO ARAGON - MOLIERE-INTEGRATED ENGINEERING SERVICES",
-      "local": "BAJO ARAGON",
-      "visitante": "MOLIERE-INTEGRATED ENGINEERING SERVICES",
-      "resultado": "28-41",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     }
-    ]
-   },
-   "proxima": {
-    "titulo": "Próxima Jornada 4 15/11/2026",
+    "titulo": "Jornada 4 15/11/2026",
     "partidos": [
      {
       "texto": "MOLIERE-INTEGRATED ENGINEERING SERVICES - CB VALDEFIERRO",
       "local": "MOLIERE-INTEGRATED ENGINEERING SERVICES",
       "visitante": "CB VALDEFIERRO",
-      "resultado": null,
+      "resultado": "30-38",
       "fecha": "14/11/2026",
       "hora": null,
-      "campo": "LYCEE FRANÇAIS MOLIERE. MANUEL MARRACO (Zaragoza)"
+      "campo": null
      },
      {
       "texto": "CBA-ESTO SE MUEVE - BAJO ARAGON",
       "local": "CBA-ESTO SE MUEVE",
       "visitante": "BAJO ARAGON",
-      "resultado": null,
+      "resultado": "34-20",
       "fecha": "15/11/2026",
       "hora": null,
       "campo": null
@@ -598,19 +557,60 @@
       "texto": "BASKET LUPUS SFC - CB FUENTES",
       "local": "BASKET LUPUS SFC",
       "visitante": "CB FUENTES",
-      "resultado": null,
+      "resultado": "51-58",
       "fecha": "14/11/2026",
       "hora": null,
-      "campo": "PAB. LA JOTA. MANUEL VIOLA, S/N (Zaragoza)"
+      "campo": null
      },
      {
       "texto": "WIYOB BARBASTRO - DOMINICOS",
       "local": "WIYOB BARBASTRO",
       "visitante": "DOMINICOS",
-      "resultado": null,
+      "resultado": "48-56",
       "fecha": "14/11/2026",
       "hora": null,
-      "campo": "PABELLON ANGEL ORUS. MONSEÑOR ESCRIBA, S/Nº (Barbastro)"
+      "campo": null
+     }
+    ]
+   },
+   "proxima": {
+    "titulo": "Próxima Jornada 5 22/11/2026",
+    "partidos": [
+     {
+      "texto": "CB VALDEFIERRO - DOMINICOS",
+      "local": "CB VALDEFIERRO",
+      "visitante": "DOMINICOS",
+      "resultado": null,
+      "fecha": "22/11/2026",
+      "hora": null,
+      "campo": "P.K. VALDEFIERRO. VIA LACTEA (Zaragoza)"
+     },
+     {
+      "texto": "CB FUENTES - WIYOB BARBASTRO",
+      "local": "CB FUENTES",
+      "visitante": "WIYOB BARBASTRO",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": "PAB. FUENTES. DESCONOCIDA (Fuentes de Ebro)"
+     },
+     {
+      "texto": "BAJO ARAGON - BASKET LUPUS SFC",
+      "local": "BAJO ARAGON",
+      "visitante": "BASKET LUPUS SFC",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": "BAJO ARAGON. PADRE CHAMINADE, 6 (Zaragoza)"
+     },
+     {
+      "texto": "MOLIERE-INTEGRATED ENGINEERING SERVICES - CBA-ESTO SE MUEVE",
+      "local": "MOLIERE-INTEGRATED ENGINEERING SERVICES",
+      "visitante": "CBA-ESTO SE MUEVE",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": "LYCEE FRANÇAIS MOLIERE. MANUEL MARRACO (Zaragoza)"
      }
     ]
    },
@@ -618,90 +618,90 @@
     {
      "pos": 1,
      "equipo": "CBA-ESTO SE MUEVE",
-     "pj": 3,
-     "pg": 2,
+     "pj": 4,
+     "pg": 3,
      "pp": 1,
-     "pf": 174,
-     "pc": 144,
-     "pts": 5,
-     "dif": "+2"
+     "pf": 208,
+     "pc": 164,
+     "pts": 7,
+     "dif": "+3"
     },
     {
      "pos": 2,
-     "equipo": "BAJO ARAGON",
-     "pj": 3,
-     "pg": 2,
-     "pp": 1,
-     "pf": 120,
-     "pc": 95,
-     "pts": 5,
-     "dif": "-1"
-    },
-    {
-     "pos": 3,
      "equipo": "DOMINICOS",
-     "pj": 3,
-     "pg": 2,
+     "pj": 4,
+     "pg": 3,
      "pp": 1,
-     "pf": 141,
-     "pc": 122,
-     "pts": 5,
-     "dif": "+1"
-    },
-    {
-     "pos": 4,
-     "equipo": "MOLIERE-INTEGRATED ENGINEERING SERVICES",
-     "pj": 3,
-     "pg": 2,
-     "pp": 1,
-     "pf": 116,
-     "pc": 103,
-     "pts": 5,
+     "pf": 197,
+     "pc": 170,
+     "pts": 7,
      "dif": "+2"
     },
     {
-     "pos": 5,
-     "equipo": "WIYOB BARBASTRO",
-     "pj": 3,
-     "pg": 2,
+     "pos": 3,
+     "equipo": "CB VALDEFIERRO",
+     "pj": 4,
+     "pg": 3,
      "pp": 1,
+     "pf": 136,
+     "pc": 125,
+     "pts": 7,
+     "dif": "+2"
+    },
+    {
+     "pos": 4,
+     "equipo": "BAJO ARAGON",
+     "pj": 4,
+     "pg": 2,
+     "pp": 2,
      "pf": 140,
-     "pc": 134,
-     "pts": 5,
+     "pc": 129,
+     "pts": 6,
+     "dif": "-2"
+    },
+    {
+     "pos": 5,
+     "equipo": "MOLIERE-INTEGRATED ENGINEERING SERVICES",
+     "pj": 4,
+     "pg": 2,
+     "pp": 2,
+     "pf": 146,
+     "pc": 141,
+     "pts": 6,
      "dif": "-1"
     },
     {
      "pos": 6,
-     "equipo": "CB VALDEFIERRO",
-     "pj": 3,
+     "equipo": "WIYOB BARBASTRO",
+     "pj": 4,
      "pg": 2,
-     "pp": 1,
-     "pf": 98,
-     "pc": 95,
-     "pts": 5,
-     "dif": "+1"
+     "pp": 2,
+     "pf": 188,
+     "pc": 190,
+     "pts": 6,
+     "dif": "-2"
     },
     {
      "pos": 7,
      "equipo": "CB FUENTES",
-     "pj": 3,
-     "pg": 0,
+     "pj": 4,
+     "pg": 1,
      "pp": 3,
-     "pf": 94,
-     "pc": 138,
-     "pts": 3,
-     "dif": "-3"
+     "pf": 152,
+     "pc": 189,
+     "pts": 5,
+     "dif": "+1"
     },
     {
      "pos": 8,
      "equipo": "BASKET LUPUS SFC",
-     "pj": 3,
+     "pj": 4,
      "pg": 0,
-     "pp": 3,
-     "pf": 82,
-     "pc": 134,
-     "pts": 3,
-     "dif": "-3"
+     "pp": 4,
+     "pf": 133,
+     "pc": 192,
+     "pts": 4,
+     "dif": "-4"
     }
    ],
    "club": "BARBASTRO",
@@ -711,102 +711,102 @@
    "competicion": "2026/2027 Cº Aragón Junior Masculino 3ª",
    "grupo": "Primera Fase Grupo 02",
    "jornada": {
-    "titulo": "Jornada 3 08/11/2026",
+    "titulo": "Jornada 4 15/11/2026",
     "partidos": [
      {
-      "texto": "MUERDE LA PASTA ALIERTA C - CRISTO REY A",
-      "local": "MUERDE LA PASTA ALIERTA C",
-      "visitante": "CRISTO REY A",
-      "resultado": "55-58",
-      "fecha": "07/11/2026",
+      "texto": "SANTA ISABEL DEPORTIVO - MUERDE LA PASTA ALIERTA C",
+      "local": "SANTA ISABEL DEPORTIVO",
+      "visitante": "MUERDE LA PASTA ALIERTA C",
+      "resultado": "38-44",
+      "fecha": "14/11/2026",
       "hora": null,
       "campo": null
      },
      {
-      "texto": "WIYOB BARBASTRO - MARIANISTAS C1",
-      "local": "WIYOB BARBASTRO",
-      "visitante": "MARIANISTAS C1",
-      "resultado": "64-49",
-      "fecha": "07/11/2026",
+      "texto": "DOCTOR AZUA - BASKET ARAGON",
+      "local": "DOCTOR AZUA",
+      "visitante": "BASKET ARAGON",
+      "resultado": "61-67",
+      "fecha": "14/11/2026",
       "hora": null,
       "campo": null
      },
      {
-      "texto": "MOLIERE-INTEGRATED ENGINEERING SERVICES - BASKET LUPUS JMC",
-      "local": "MOLIERE-INTEGRATED ENGINEERING SERVICES",
-      "visitante": "BASKET LUPUS JMC",
-      "resultado": "56-45",
-      "fecha": "07/11/2026",
+      "texto": "BASKET LUPUS JMC - CB MONZON",
+      "local": "BASKET LUPUS JMC",
+      "visitante": "CB MONZON",
+      "resultado": "45-70",
+      "fecha": "14/11/2026",
       "hora": null,
       "campo": null
      },
      {
-      "texto": "CB MONZON - DOCTOR AZUA",
-      "local": "CB MONZON",
-      "visitante": "DOCTOR AZUA",
-      "resultado": "55-51",
-      "fecha": "07/11/2026",
+      "texto": "MARIANISTAS C1 - MOLIERE-INTEGRATED ENGINEERING SERVICES",
+      "local": "MARIANISTAS C1",
+      "visitante": "MOLIERE-INTEGRATED ENGINEERING SERVICES",
+      "resultado": "50-35",
+      "fecha": "14/11/2026",
       "hora": null,
       "campo": null
      },
      {
-      "texto": "BASKET ARAGON - SANTA ISABEL DEPORTIVO",
-      "local": "BASKET ARAGON",
-      "visitante": "SANTA ISABEL DEPORTIVO",
-      "resultado": "27-82",
-      "fecha": "07/11/2026",
+      "texto": "CRISTO REY A - WIYOB BARBASTRO",
+      "local": "CRISTO REY A",
+      "visitante": "WIYOB BARBASTRO",
+      "resultado": "60-45",
+      "fecha": "14/11/2026",
       "hora": null,
       "campo": null
      }
     ]
    },
    "proxima": {
-    "titulo": "Próxima Jornada 4 15/11/2026",
+    "titulo": "Próxima Jornada 5 22/11/2026",
     "partidos": [
      {
-      "texto": "SANTA ISABEL DEPORTIVO - MUERDE LA PASTA ALIERTA C",
-      "local": "SANTA ISABEL DEPORTIVO",
-      "visitante": "MUERDE LA PASTA ALIERTA C",
-      "resultado": null,
-      "fecha": "14/11/2026",
-      "hora": null,
-      "campo": "PAB FERNANDO ESCARTIN. DESCONOCIDA (Santa Isabel)"
-     },
-     {
-      "texto": "DOCTOR AZUA - BASKET ARAGON",
-      "local": "DOCTOR AZUA",
-      "visitante": "BASKET ARAGON",
-      "resultado": null,
-      "fecha": "14/11/2026",
-      "hora": null,
-      "campo": "DOCTOR AZUA. PEDRO III EL GRANDE, 4 (Zaragoza)"
-     },
-     {
-      "texto": "BASKET LUPUS JMC - CB MONZON",
-      "local": "BASKET LUPUS JMC",
-      "visitante": "CB MONZON",
-      "resultado": null,
-      "fecha": "14/11/2026",
-      "hora": null,
-      "campo": "PAB. LA JOTA. MANUEL VIOLA (Zaragoza)"
-     },
-     {
-      "texto": "MARIANISTAS C1 - MOLIERE-INTEGRATED ENGINEERING SERVICES",
-      "local": "MARIANISTAS C1",
-      "visitante": "MOLIERE-INTEGRATED ENGINEERING SERVICES",
-      "resultado": null,
-      "fecha": "14/11/2026",
-      "hora": null,
-      "campo": "MARIANISTAS. Pº REYES DE ARAGON (Zaragoza)"
-     },
-     {
-      "texto": "CRISTO REY A - WIYOB BARBASTRO",
-      "local": "CRISTO REY A",
+      "texto": "MUERDE LA PASTA ALIERTA C - WIYOB BARBASTRO",
+      "local": "MUERDE LA PASTA ALIERTA C",
       "visitante": "WIYOB BARBASTRO",
       "resultado": null,
-      "fecha": "14/11/2026",
+      "fecha": "21/11/2026",
       "hora": null,
-      "campo": "CRISTO REY. AV. ACADEMIA GRAL. MILITAR (Zaragoza)"
+      "campo": "CESAR AUGUSTO. ASIN Y PALACIOS (Zaragoza)"
+     },
+     {
+      "texto": "MOLIERE-INTEGRATED ENGINEERING SERVICES - CRISTO REY A",
+      "local": "MOLIERE-INTEGRATED ENGINEERING SERVICES",
+      "visitante": "CRISTO REY A",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": "ESCOLAPIOS. CONDE ARANDA (Zaragoza)"
+     },
+     {
+      "texto": "CB MONZON - MARIANISTAS C1",
+      "local": "CB MONZON",
+      "visitante": "MARIANISTAS C1",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": "PABELLON MUNICIPAL. DESCONOCIDA (Monzón)"
+     },
+     {
+      "texto": "BASKET ARAGON - BASKET LUPUS JMC",
+      "local": "BASKET ARAGON",
+      "visitante": "BASKET LUPUS JMC",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": "SIGLO XXI. AV. RANILLAS (Zaragoza)"
+     },
+     {
+      "texto": "SANTA ISABEL DEPORTIVO - DOCTOR AZUA",
+      "local": "SANTA ISABEL DEPORTIVO",
+      "visitante": "DOCTOR AZUA",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": "PAB FERNANDO ESCARTIN. DESCONOCIDA (Santa Isabel)"
      }
     ]
    },
@@ -814,112 +814,112 @@
     {
      "pos": 1,
      "equipo": "SANTA ISABEL DEPORTIVO",
-     "pj": 3,
+     "pj": 4,
      "pg": 3,
-     "pp": 0,
-     "pf": 201,
-     "pc": 82,
-     "pts": 6,
-     "dif": "+3"
+     "pp": 1,
+     "pf": 239,
+     "pc": 126,
+     "pts": 7,
+     "dif": "-1"
     },
     {
      "pos": 2,
-     "equipo": "WIYOB BARBASTRO",
-     "pj": 3,
+     "equipo": "MUERDE LA PASTA ALIERTA C",
+     "pj": 4,
      "pg": 3,
-     "pp": 0,
-     "pf": 181,
-     "pc": 128,
-     "pts": 6,
-     "dif": "+3"
+     "pp": 1,
+     "pf": 223,
+     "pc": 182,
+     "pts": 7,
+     "dif": "+1"
     },
     {
      "pos": 3,
-     "equipo": "MUERDE LA PASTA ALIERTA C",
-     "pj": 3,
-     "pg": 2,
+     "equipo": "WIYOB BARBASTRO",
+     "pj": 4,
+     "pg": 3,
      "pp": 1,
-     "pf": 179,
-     "pc": 144,
-     "pts": 5,
+     "pf": 226,
+     "pc": 188,
+     "pts": 7,
      "dif": "-1"
     },
     {
      "pos": 4,
      "equipo": "CRISTO REY A",
-     "pj": 3,
-     "pg": 2,
+     "pj": 4,
+     "pg": 3,
      "pp": 1,
-     "pf": 162,
-     "pc": 150,
-     "pts": 5,
-     "dif": "+1"
+     "pf": 222,
+     "pc": 195,
+     "pts": 7,
+     "dif": "+2"
     },
     {
      "pos": 5,
      "equipo": "CB MONZON",
-     "pj": 3,
-     "pg": 2,
+     "pj": 4,
+     "pg": 3,
      "pp": 1,
-     "pf": 154,
-     "pc": 163,
-     "pts": 5,
-     "dif": "+1"
-    },
-    {
-     "pos": 6,
-     "equipo": "MOLIERE-INTEGRATED ENGINEERING SERVICES",
-     "pj": 3,
-     "pg": 2,
-     "pp": 1,
-     "pf": 118,
-     "pc": 131,
-     "pts": 5,
+     "pf": 224,
+     "pc": 208,
+     "pts": 7,
      "dif": "+2"
     },
     {
-     "pos": 7,
+     "pos": 6,
      "equipo": "MARIANISTAS C1",
-     "pj": 3,
-     "pg": 1,
+     "pj": 4,
+     "pg": 2,
      "pp": 2,
-     "pf": 155,
+     "pf": 205,
+     "pc": 216,
+     "pts": 6,
+     "dif": "+1"
+    },
+    {
+     "pos": 7,
+     "equipo": "MOLIERE-INTEGRATED ENGINEERING SERVICES",
+     "pj": 4,
+     "pg": 2,
+     "pp": 2,
+     "pf": 153,
      "pc": 181,
-     "pts": 4,
+     "pts": 6,
      "dif": "-1"
     },
     {
      "pos": 8,
-     "equipo": "DOCTOR AZUA",
-     "pj": 3,
-     "pg": 0,
+     "equipo": "BASKET ARAGON",
+     "pj": 4,
+     "pg": 1,
      "pp": 3,
-     "pf": 122,
-     "pc": 153,
-     "pts": 3,
-     "dif": "-3"
+     "pf": 190,
+     "pc": 282,
+     "pts": 5,
+     "dif": "+1"
     },
     {
      "pos": 9,
-     "equipo": "BASKET LUPUS JMC",
-     "pj": 3,
+     "equipo": "DOCTOR AZUA",
+     "pj": 4,
      "pg": 0,
-     "pp": 3,
-     "pf": 111,
-     "pc": 153,
-     "pts": 3,
-     "dif": "-3"
+     "pp": 4,
+     "pf": 183,
+     "pc": 220,
+     "pts": 4,
+     "dif": "-4"
     },
     {
      "pos": 10,
-     "equipo": "BASKET ARAGON",
-     "pj": 3,
+     "equipo": "BASKET LUPUS JMC",
+     "pj": 4,
      "pg": 0,
-     "pp": 3,
-     "pf": 123,
-     "pc": 221,
-     "pts": 3,
-     "dif": "-3"
+     "pp": 4,
+     "pf": 156,
+     "pc": 223,
+     "pts": 4,
+     "dif": "-4"
     }
    ],
    "club": "BARBASTRO",
