@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-15T23:05:18Z",
- "huella": "05f7920be33851c60a5f8cc92dc93660e95bb8f81993186a773eee4e67f75f31",
+ "actualizado": "2026-11-16T16:34:29Z",
+ "huella": "8612ba98197bdd6fc637e0e938396eaab8b93e5ce136418d18c0444c1a96cf09",
  "equipos": {
   "primer-equipo": {
    "competicion": "2026/2027 TERCERA FEB",
@@ -929,54 +929,13 @@
    "competicion": "2026/2027 Cadete Femenino - Huesca",
    "grupo": "Liga Regular Grupo 01",
    "jornada": {
-    "titulo": "Jornada 2 07/11/2026",
-    "partidos": [
-     {
-      "texto": "CB PEÑAS - VISALIA CBF HUESCA",
-      "local": "CB PEÑAS",
-      "visitante": "VISALIA CBF HUESCA",
-      "resultado": "20-43",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "PEÑA LA MURGA SABIÑÁNIGO - STAR CBF HUESCA",
-      "local": "PEÑA LA MURGA SABIÑÁNIGO",
-      "visitante": "STAR CBF HUESCA",
-      "resultado": "51-19",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "WIYOB BARBASTRO - C. DENTAL FRANCISCA VIZCARRA JACA",
-      "local": "WIYOB BARBASTRO",
-      "visitante": "C. DENTAL FRANCISCA VIZCARRA JACA",
-      "resultado": "20-75",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "C.D.E. SANTA ANA BINACED - C.B. GRAUS",
-      "local": "C.D.E. SANTA ANA BINACED",
-      "visitante": "C.B. GRAUS",
-      "resultado": "47-50",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     }
-    ]
-   },
-   "proxima": {
-    "titulo": "Próxima Jornada 3 14/11/2026",
+    "titulo": "Jornada 3 14/11/2026",
     "partidos": [
      {
       "texto": "VISALIA CBF HUESCA - C.B. GRAUS",
       "local": "VISALIA CBF HUESCA",
       "visitante": "C.B. GRAUS",
-      "resultado": null,
+      "resultado": "65-41",
       "fecha": "14/11/2026",
       "hora": null,
       "campo": null
@@ -985,28 +944,69 @@
       "texto": "C. DENTAL FRANCISCA VIZCARRA JACA - C.D.E. SANTA ANA BINACED",
       "local": "C. DENTAL FRANCISCA VIZCARRA JACA",
       "visitante": "C.D.E. SANTA ANA BINACED",
-      "resultado": null,
+      "resultado": "57-18",
       "fecha": "14/11/2026",
       "hora": null,
-      "campo": "POLIDEPORTIVO MONTE OROEL. CALLE ESTACION, C/Nº (Jaca)"
+      "campo": null
      },
      {
       "texto": "STAR CBF HUESCA - WIYOB BARBASTRO",
       "local": "STAR CBF HUESCA",
       "visitante": "WIYOB BARBASTRO",
-      "resultado": null,
+      "resultado": "31-52",
       "fecha": "14/11/2026",
       "hora": null,
-      "campo": "PAB. ALCORAZ. DOCTOR ARTERO, 14 (Huesca)"
+      "campo": null
      },
      {
       "texto": "CB PEÑAS - C.B. MONZÓN",
       "local": "CB PEÑAS",
       "visitante": "C.B. MONZÓN",
-      "resultado": null,
+      "resultado": "22-63",
       "fecha": "14/11/2026",
       "hora": null,
-      "campo": "PAB. ALCORAZ. CALLE BINÉFAR, 5 (_ (Huesca))"
+      "campo": null
+     }
+    ]
+   },
+   "proxima": {
+    "titulo": "Próxima Jornada 4 21/11/2026",
+    "partidos": [
+     {
+      "texto": "C.B. MONZÓN - VISALIA CBF HUESCA",
+      "local": "C.B. MONZÓN",
+      "visitante": "VISALIA CBF HUESCA",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": null
+     },
+     {
+      "texto": "PEÑA LA MURGA SABIÑÁNIGO - CB PEÑAS",
+      "local": "PEÑA LA MURGA SABIÑÁNIGO",
+      "visitante": "CB PEÑAS",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": null
+     },
+     {
+      "texto": "C.D.E. SANTA ANA BINACED - STAR CBF HUESCA",
+      "local": "C.D.E. SANTA ANA BINACED",
+      "visitante": "STAR CBF HUESCA",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": "PABELLON MUNICIPAL. PABELLON MUNICIPAL (Binaced)"
+     },
+     {
+      "texto": "C.B. GRAUS - C. DENTAL FRANCISCA VIZCARRA JACA",
+      "local": "C.B. GRAUS",
+      "visitante": "C. DENTAL FRANCISCA VIZCARRA JACA",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": "PAB. MUNICIPAL. BENABARRE, S/N (Graus)"
      }
     ]
    },
@@ -1014,38 +1014,60 @@
     {
      "pos": 1,
      "equipo": "C. DENTAL FRANCISCA VIZCARRA JACA",
-     "pj": 2,
-     "pg": 2,
+     "pj": 3,
+     "pg": 3,
      "pp": 0,
-     "pf": 133,
-     "pc": 48,
-     "pts": 4,
-     "dif": "+2"
+     "pf": 190,
+     "pc": 66,
+     "pts": 6,
+     "dif": "+3"
     },
     {
      "pos": 2,
      "equipo": "VISALIA CBF HUESCA",
-     "pj": 2,
-     "pg": 2,
+     "pj": 3,
+     "pg": 3,
      "pp": 0,
-     "pf": 108,
-     "pc": 47,
-     "pts": 4,
-     "dif": "+2"
+     "pf": 173,
+     "pc": 88,
+     "pts": 6,
+     "dif": "+3"
     },
     {
      "pos": 3,
      "equipo": "C.B. GRAUS",
+     "pj": 3,
+     "pg": 2,
+     "pp": 1,
+     "pf": 129,
+     "pc": 149,
+     "pts": 5,
+     "dif": "-1"
+    },
+    {
+     "pos": 4,
+     "equipo": "C.B. MONZÓN",
      "pj": 2,
      "pg": 2,
      "pp": 0,
-     "pf": 88,
-     "pc": 84,
+     "pf": 147,
+     "pc": 31,
      "pts": 4,
      "dif": "+2"
     },
     {
-     "pos": 4,
+     "pos": 5,
+     "equipo": "WIYOB BARBASTRO",
+     "pj": 3,
+     "pg": 1,
+     "pp": 2,
+     "pf": 109,
+     "pc": 144,
+     "pts": 4,
+     "dif": "+1"
+    },
+    {
+     "pos": 6,
      "equipo": "PEÑA LA MURGA SABIÑÁNIGO",
      "pj": 2,
      "pg": 1,
@@ -1056,59 +1078,37 @@
      "dif": "+1"
     },
     {
-     "pos": 5,
-     "equipo": "C.B. MONZÓN",
-     "pj": 1,
-     "pg": 1,
-     "pp": 0,
-     "pf": 84,
-     "pc": 9,
-     "pts": 2,
-     "dif": "+1"
-    },
-    {
-     "pos": 6,
-     "equipo": "C.D.E. SANTA ANA BINACED",
-     "pj": 2,
-     "pg": 0,
-     "pp": 2,
-     "pf": 74,
-     "pc": 115,
-     "pts": 2,
-     "dif": "-2"
-    },
-    {
      "pos": 7,
-     "equipo": "WIYOB BARBASTRO",
-     "pj": 2,
+     "equipo": "C.D.E. SANTA ANA BINACED",
+     "pj": 3,
      "pg": 0,
-     "pp": 2,
-     "pf": 57,
-     "pc": 113,
-     "pts": 2,
-     "dif": "-2"
+     "pp": 3,
+     "pf": 92,
+     "pc": 172,
+     "pts": 3,
+     "dif": "-3"
     },
     {
      "pos": 8,
      "equipo": "STAR CBF HUESCA",
-     "pj": 2,
+     "pj": 3,
      "pg": 0,
-     "pp": 2,
-     "pf": 28,
-     "pc": 135,
-     "pts": 2,
-     "dif": "-2"
+     "pp": 3,
+     "pf": 59,
+     "pc": 187,
+     "pts": 3,
+     "dif": "-3"
     },
     {
      "pos": 9,
      "equipo": "CB PEÑAS",
-     "pj": 1,
+     "pj": 2,
      "pg": 0,
-     "pp": 1,
-     "pf": 20,
-     "pc": 43,
-     "pts": 1,
-     "dif": "-1"
+     "pp": 2,
+     "pf": 42,
+     "pc": 106,
+     "pts": 2,
+     "dif": "-2"
     }
    ],
    "club": "BARBASTRO",
@@ -1118,84 +1118,84 @@
    "competicion": "2026/2027 Cadete Masculino - Huesca",
    "grupo": "Liga Regular Grupo 01",
    "jornada": {
-    "titulo": "Jornada 2 07/11/2026",
+    "titulo": "Jornada 3 14/11/2026",
     "partidos": [
      {
-      "texto": "C.B. PEÑAS A - C.B. PEÑAS B",
+      "texto": "C.B. PEÑAS B - C.B. GRAUS",
+      "local": "C.B. PEÑAS B",
+      "visitante": "C.B. GRAUS",
+      "resultado": "19-108",
+      "fecha": "14/11/2026",
+      "hora": null,
+      "campo": null
+     },
+     {
+      "texto": "NEUMÁTICOS BARA BOSCOS - WIYOB BARBASTRO",
+      "local": "NEUMÁTICOS BARA BOSCOS",
+      "visitante": "WIYOB BARBASTRO",
+      "resultado": "21-102",
+      "fecha": "14/11/2026",
+      "hora": null,
+      "campo": null
+     },
+     {
+      "texto": "SUPERMERCADOS ALTOARAGÓN BOSCOS - PEÑA LA MURGA SABIÑÁNIGO",
+      "local": "SUPERMERCADOS ALTOARAGÓN BOSCOS",
+      "visitante": "PEÑA LA MURGA SABIÑÁNIGO",
+      "resultado": "67-35",
+      "fecha": "14/11/2026",
+      "hora": null,
+      "campo": null
+     },
+     {
+      "texto": "C.B. PEÑAS A - EID SOBRARBE",
       "local": "C.B. PEÑAS A",
-      "visitante": "C.B. PEÑAS B",
-      "resultado": "71-35",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "EID SOBRARBE - SUPERMERCADOS ALTOARAGÓN BOSCOS",
-      "local": "EID SOBRARBE",
-      "visitante": "SUPERMERCADOS ALTOARAGÓN BOSCOS",
-      "resultado": "36-92",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "PEÑA LA MURGA SABIÑÁNIGO - NEUMÁTICOS BARA BOSCOS",
-      "local": "PEÑA LA MURGA SABIÑÁNIGO",
-      "visitante": "NEUMÁTICOS BARA BOSCOS",
-      "resultado": "59-29",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "WIYOB BARBASTRO - CARNICERIA UBIETO JACA",
-      "local": "WIYOB BARBASTRO",
-      "visitante": "CARNICERIA UBIETO JACA",
-      "resultado": "69-36",
-      "fecha": "07/11/2026",
+      "visitante": "EID SOBRARBE",
+      "resultado": "80-44",
+      "fecha": "14/11/2026",
       "hora": null,
       "campo": null
      }
     ]
    },
    "proxima": {
-    "titulo": "Próxima Jornada 3 14/11/2026",
+    "titulo": "Próxima Jornada 4 21/11/2026",
     "partidos": [
      {
-      "texto": "C.B. PEÑAS B - C.B. GRAUS",
-      "local": "C.B. PEÑAS B",
-      "visitante": "C.B. GRAUS",
+      "texto": "EID SOBRARBE - C.B. PEÑAS B",
+      "local": "EID SOBRARBE",
+      "visitante": "C.B. PEÑAS B",
       "resultado": null,
-      "fecha": "14/11/2026",
+      "fecha": "21/11/2026",
       "hora": null,
-      "campo": "PEÑAS CENTER. C/ Alcañiz, 5-7 (_ (Huesca))"
+      "campo": "PABELLON MUNICIPAL. PABELLON MUNICIPAL (Boltaña)"
      },
      {
-      "texto": "NEUMÁTICOS BARA BOSCOS - WIYOB BARBASTRO",
-      "local": "NEUMÁTICOS BARA BOSCOS",
-      "visitante": "WIYOB BARBASTRO",
+      "texto": "PEÑA LA MURGA SABIÑÁNIGO - C.B. PEÑAS A",
+      "local": "PEÑA LA MURGA SABIÑÁNIGO",
+      "visitante": "C.B. PEÑAS A",
       "resultado": null,
-      "fecha": "14/11/2026",
+      "fecha": "21/11/2026",
       "hora": null,
-      "campo": "DON BOSCO. AVDA. MONREAL, 14 (Huesca)"
+      "campo": "PAB. MUNICIPAL PUENTE SARDAS. C/ DERECHOS HUMANOS, 1 (Sabiñánigo)"
      },
      {
-      "texto": "SUPERMERCADOS ALTOARAGÓN BOSCOS - PEÑA LA MURGA SABIÑÁNIGO",
-      "local": "SUPERMERCADOS ALTOARAGÓN BOSCOS",
-      "visitante": "PEÑA LA MURGA SABIÑÁNIGO",
+      "texto": "WIYOB BARBASTRO - SUPERMERCADOS ALTOARAGÓN BOSCOS",
+      "local": "WIYOB BARBASTRO",
+      "visitante": "SUPERMERCADOS ALTOARAGÓN BOSCOS",
       "resultado": null,
-      "fecha": "14/11/2026",
+      "fecha": "21/11/2026",
       "hora": null,
-      "campo": "PAB. DON BOSCOS. AV. MONREAL, 14 (Huesca)"
+      "campo": "PABELLÓN ANGEL ORÚS. C/OBISPO ABAD Y LASIERRA, S/NÚM (Barbastro)"
      },
      {
-      "texto": "C.B. PEÑAS A - EID SOBRARBE",
-      "local": "C.B. PEÑAS A",
-      "visitante": "EID SOBRARBE",
+      "texto": "C.B. GRAUS - CARNICERIA UBIETO JACA",
+      "local": "C.B. GRAUS",
+      "visitante": "CARNICERIA UBIETO JACA",
       "resultado": null,
-      "fecha": "14/11/2026",
+      "fecha": "21/11/2026",
       "hora": null,
-      "campo": "PEÑAS CENTER. C/ Alcañiz, 5-7 (Huesca)"
+      "campo": "PAB. GRAUS. CTRA. BENABARRE, S/N (Graus)"
      }
     ]
    },
@@ -1203,71 +1203,82 @@
     {
      "pos": 1,
      "equipo": "SUPERMERCADOS ALTOARAGÓN BOSCOS",
+     "pj": 3,
+     "pg": 3,
+     "pp": 0,
+     "pf": 242,
+     "pc": 105,
+     "pts": 6,
+     "dif": "+3"
+    },
+    {
+     "pos": 2,
+     "equipo": "WIYOB BARBASTRO",
+     "pj": 3,
+     "pg": 2,
+     "pp": 1,
+     "pf": 222,
+     "pc": 157,
+     "pts": 5,
+     "dif": "+2"
+    },
+    {
+     "pos": 3,
+     "equipo": "C.B. PEÑAS A",
+     "pj": 3,
+     "pg": 2,
+     "pp": 1,
+     "pf": 185,
+     "pc": 162,
+     "pts": 5,
+     "dif": "+2"
+    },
+    {
+     "pos": 4,
+     "equipo": "PEÑA LA MURGA SABIÑÁNIGO",
+     "pj": 3,
+     "pg": 2,
+     "pp": 1,
+     "pf": 126,
+     "pc": 126,
+     "pts": 5,
+     "dif": "-1"
+    },
+    {
+     "pos": 5,
+     "equipo": "C.B. GRAUS",
      "pj": 2,
      "pg": 2,
      "pp": 0,
-     "pf": 175,
+     "pf": 208,
      "pc": 70,
      "pts": 4,
      "dif": "+2"
     },
     {
-     "pos": 2,
-     "equipo": "PEÑA LA MURGA SABIÑÁNIGO",
-     "pj": 2,
-     "pg": 2,
-     "pp": 0,
-     "pf": 91,
-     "pc": 59,
-     "pts": 4,
-     "dif": "+2"
-    },
-    {
-     "pos": 3,
-     "equipo": "NEUMÁTICOS BARA BOSCOS",
-     "pj": 2,
-     "pg": 1,
-     "pp": 1,
-     "pf": 91,
-     "pc": 76,
-     "pts": 3,
-     "dif": "-1"
-    },
-    {
-     "pos": 4,
-     "equipo": "C.B. PEÑAS A",
-     "pj": 2,
-     "pg": 1,
-     "pp": 1,
-     "pf": 105,
-     "pc": 118,
-     "pts": 3,
-     "dif": "+1"
-    },
-    {
-     "pos": 5,
-     "equipo": "WIYOB BARBASTRO",
-     "pj": 2,
-     "pg": 1,
-     "pp": 1,
-     "pf": 120,
-     "pc": 136,
-     "pts": 3,
-     "dif": "+1"
-    },
-    {
      "pos": 6,
-     "equipo": "C.B. GRAUS",
-     "pj": 1,
+     "equipo": "NEUMÁTICOS BARA BOSCOS",
+     "pj": 3,
      "pg": 1,
-     "pp": 0,
-     "pf": 100,
-     "pc": 51,
-     "pts": 2,
-     "dif": "+1"
+     "pp": 2,
+     "pf": 112,
+     "pc": 178,
+     "pts": 4,
+     "dif": "-2"
     },
     {
      "pos": 7,
+     "equipo": "EID SOBRARBE",
+     "pj": 3,
+     "pg": 0,
+     "pp": 3,
+     "pf": 97,
+     "pc": 234,
+     "pts": 3,
+     "dif": "-3"
+    },
+    {
+     "pos": 8,
      "equipo": "CARNICERIA UBIETO JACA",
      "pj": 2,
      "pg": 0,
@@ -1278,26 +1289,15 @@
      "dif": "-2"
     },
     {
-     "pos": 8,
-     "equipo": "EID SOBRARBE",
+     "pos": 9,
+     "equipo": "C.B. PEÑAS B",
      "pj": 2,
      "pg": 0,
      "pp": 2,
-     "pf": 53,
-     "pc": 154,
+     "pf": 54,
+     "pc": 179,
      "pts": 2,
      "dif": "-2"
-    },
-    {
-     "pos": 9,
-     "equipo": "C.B. PEÑAS B",
-     "pj": 1,
-     "pg": 0,
-     "pp": 1,
-     "pf": 35,
-     "pc": 71,
-     "pts": 1,
-     "dif": "-1"
     }
    ],
    "club": "BARBASTRO",
@@ -1307,54 +1307,22 @@
    "competicion": "2026/2027 Infantil Masculino - Huesca",
    "grupo": "Liga Regular Grupo 01",
    "jornada": {
-    "titulo": "Jornada 2 07/11/2026",
-    "partidos": [
-     {
-      "texto": "SUPERMERCADOS ALTOARAGÓN BOSCOS - C.B. GRAUS",
-      "local": "SUPERMERCADOS ALTOARAGÓN BOSCOS",
-      "visitante": "C.B. GRAUS",
-      "resultado": "70-32",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "C.B. MONZÓN NEGRO - IES RAMON Y CAJAL HUESCA",
-      "local": "C.B. MONZÓN NEGRO",
-      "visitante": "IES RAMON Y CAJAL HUESCA",
-      "resultado": "15-67",
-      "fecha": "07/11/2026",
-      "hora": null,
-      "campo": null
-     },
-     {
-      "texto": "C.B. MONZÓN AMARILLO - WIYOB BARBASTRO",
-      "local": "C.B. MONZÓN AMARILLO",
-      "visitante": "WIYOB BARBASTRO",
-      "resultado": "29-67",
-      "fecha": "07/11/2026",
-      "hora": "16:00",
-      "campo": null
-     }
-    ]
-   },
-   "proxima": {
-    "titulo": "Próxima Jornada 3 14/11/2026",
+    "titulo": "Jornada 3 14/11/2026",
     "partidos": [
      {
       "texto": "C.B. GRAUS - WIYOB BARBASTRO",
       "local": "C.B. GRAUS",
       "visitante": "WIYOB BARBASTRO",
-      "resultado": null,
+      "resultado": "16-68",
       "fecha": "14/11/2026",
       "hora": null,
-      "campo": "PAB. GRAUS. CTRA. BENASQUE S/NÚM (Graus)"
+      "campo": null
      },
      {
       "texto": "IES RAMON Y CAJAL HUESCA - C.B. MONZÓN AMARILLO",
       "local": "IES RAMON Y CAJAL HUESCA",
       "visitante": "C.B. MONZÓN AMARILLO",
-      "resultado": null,
+      "resultado": "55-4",
       "fecha": "14/11/2026",
       "hora": null,
       "campo": null
@@ -1363,79 +1331,111 @@
       "texto": "SUPERMERCADOS ALTOARAGÓN BOSCOS - C.B. MONZÓN NEGRO",
       "local": "SUPERMERCADOS ALTOARAGÓN BOSCOS",
       "visitante": "C.B. MONZÓN NEGRO",
-      "resultado": null,
+      "resultado": "50-20",
       "fecha": "14/11/2026",
       "hora": null,
-      "campo": "PAB. DON BOSCO. AV. MONREAL, 14 (Huesca)"
+      "campo": null
+     }
+    ]
+   },
+   "proxima": {
+    "titulo": "Próxima Jornada 4 21/11/2026",
+    "partidos": [
+     {
+      "texto": "C.B. GRAUS - C.B. MONZÓN NEGRO",
+      "local": "C.B. GRAUS",
+      "visitante": "C.B. MONZÓN NEGRO",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": "PAB. GRAUS. CTRA. BENASQUE S/NÚM (Graus)"
+     },
+     {
+      "texto": "C.B. MONZÓN AMARILLO - SUPERMERCADOS ALTOARAGÓN BOSCOS",
+      "local": "C.B. MONZÓN AMARILLO",
+      "visitante": "SUPERMERCADOS ALTOARAGÓN BOSCOS",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": "16:00",
+      "campo": "PABELLÓN LOS OLÍMPICOS. C/LOS DEPORTES, S/NÚM (Monzón)"
+     },
+     {
+      "texto": "WIYOB BARBASTRO - IES RAMON Y CAJAL HUESCA",
+      "local": "WIYOB BARBASTRO",
+      "visitante": "IES RAMON Y CAJAL HUESCA",
+      "resultado": null,
+      "fecha": "21/11/2026",
+      "hora": null,
+      "campo": "Pabellón Angel Orús. C/Obispo Abad y Lasierra, s/núm (Barbastro)"
      }
     ]
    },
    "clasificacion": [
     {
      "pos": 1,
-     "equipo": "IES RAMON Y CAJAL HUESCA",
-     "pj": 2,
-     "pg": 2,
+     "equipo": "WIYOB BARBASTRO",
+     "pj": 3,
+     "pg": 3,
      "pp": 0,
-     "pf": 118,
-     "pc": 36,
-     "pts": 4,
-     "dif": "+2"
+     "pf": 210,
+     "pc": 76,
+     "pts": 6,
+     "dif": "+3"
     },
     {
      "pos": 2,
-     "equipo": "WIYOB BARBASTRO",
-     "pj": 2,
-     "pg": 2,
+     "equipo": "IES RAMON Y CAJAL HUESCA",
+     "pj": 3,
+     "pg": 3,
      "pp": 0,
-     "pf": 142,
-     "pc": 60,
-     "pts": 4,
-     "dif": "+2"
+     "pf": 173,
+     "pc": 40,
+     "pts": 6,
+     "dif": "+3"
     },
     {
      "pos": 3,
      "equipo": "SUPERMERCADOS ALTOARAGÓN BOSCOS",
-     "pj": 2,
-     "pg": 1,
+     "pj": 3,
+     "pg": 2,
      "pp": 1,
-     "pf": 91,
-     "pc": 83,
-     "pts": 3,
-     "dif": "+1"
+     "pf": 141,
+     "pc": 103,
+     "pts": 5,
+     "dif": "+2"
     },
     {
      "pos": 4,
      "equipo": "C.B. GRAUS",
-     "pj": 2,
+     "pj": 3,
      "pg": 1,
-     "pp": 1,
-     "pf": 68,
-     "pc": 101,
-     "pts": 3,
-     "dif": "-1"
+     "pp": 2,
+     "pf": 84,
+     "pc": 169,
+     "pts": 4,
+     "dif": "-2"
     },
     {
      "pos": 5,
      "equipo": "C.B. MONZÓN AMARILLO",
-     "pj": 2,
+     "pj": 3,
      "pg": 0,
-     "pp": 2,
-     "pf": 60,
-     "pc": 103,
-     "pts": 2,
-     "dif": "-2"
+     "pp": 3,
+     "pf": 64,
+     "pc": 158,
+     "pts": 3,
+     "dif": "-3"
     },
     {
      "pos": 6,
      "equipo": "C.B. MONZÓN NEGRO",
-     "pj": 2,
+     "pj": 3,
      "pg": 0,
-     "pp": 2,
-     "pf": 46,
-     "pc": 142,
-     "pts": 2,
-     "dif": "-2"
+     "pp": 3,
+     "pf": 66,
+     "pc": 192,
+     "pts": 3,
+     "dif": "-3"
     }
    ],
    "club": "BARBASTRO",
