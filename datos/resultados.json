@@ -1,89 +1,21 @@
 {
- "actualizado": "2026-11-16T16:34:29Z",
- "huella": "8612ba98197bdd6fc637e0e938396eaab8b93e5ce136418d18c0444c1a96cf09",
+ "actualizado": "2026-11-21T23:31:43Z",
+ "huella": "438033acbb326bed03cbee95207f4cfa3672d95a05e67f70a5eceb846713a5b7",
  "equipos": {
   "primer-equipo": {
    "competicion": "2026/2027 TERCERA FEB",
    "grupo": "Liga Regular \"C-B\"",
    "jornada": {
-    "titulo": "Jornada 7 15/11/2026",
-    "partidos": [
-     {
-      "texto": "CB ARTÉS - SA TINTINA CB ES CASTELL MENORCA",
-      "local": "CB ARTÉS",
-      "visitante": "SA TINTINA CB ES CASTELL MENORCA",
-      "resultado": "71-78",
-      "fecha": "15/11/2026",
-      "hora": "12:15",
-      "campo": null
-     },
-     {
-      "texto": "MONBUS - CB IGUALADA - LA PARRÓQUIA - BÁSQUET SAMÁ",
-      "local": "MONBUS - CB IGUALADA",
-      "visitante": "LA PARRÓQUIA - BÁSQUET SAMÁ",
-      "resultado": "69-78",
-      "fecha": "14/11/2026",
-      "hora": "17:30",
-      "campo": null
-     },
-     {
-      "texto": "C.B.VALLS.TALLERS PABLO MARTÍNEZ - LETRA CORPOREA BARBASTRO",
-      "local": "C.B.VALLS.TALLERS PABLO MARTÍNEZ",
-      "visitante": "LETRA CORPOREA BARBASTRO",
-      "resultado": "80-79",
-      "fecha": "14/11/2026",
-      "hora": "18:00",
-      "campo": null
-     },
-     {
-      "texto": "SD ESPANYOL BÀSQUET CORNELLÀ - CB NAVÀS VISCOLA",
-      "local": "SD ESPANYOL BÀSQUET CORNELLÀ",
-      "visitante": "CB NAVÀS VISCOLA",
-      "resultado": "88-63",
-      "fecha": "14/11/2026",
-      "hora": "19:00",
-      "campo": null
-     },
-     {
-      "texto": "FUNDACION GRUPO JORGE BALONCESTO ZUERA - PUJOL MOLLERUSSA",
-      "local": "FUNDACION GRUPO JORGE BALONCESTO ZUERA",
-      "visitante": "PUJOL MOLLERUSSA",
-      "resultado": "80-81",
-      "fecha": "14/11/2026",
-      "hora": "18:00",
-      "campo": null
-     },
-     {
-      "texto": "OCA GLOBAL C.B. SALOU - SANDÁ C.B. L´HOSPITALET",
-      "local": "OCA GLOBAL C.B. SALOU",
-      "visitante": "SANDÁ C.B. L´HOSPITALET",
-      "resultado": "91-93",
-      "fecha": "15/11/2026",
-      "hora": "17:30",
-      "campo": null
-     },
-     {
-      "texto": "SUPERMERCADOS DISKONT - CB CIUTADELLA PONENT - C.B.ROSER",
-      "local": "SUPERMERCADOS DISKONT - CB CIUTADELLA PONENT",
-      "visitante": "C.B.ROSER",
-      "resultado": "69-57",
-      "fecha": "15/11/2026",
-      "hora": "12:00",
-      "campo": null
-     }
-    ]
-   },
-   "proxima": {
-    "titulo": "Próxima Jornada 8 22/11/2026",
+    "titulo": "Jornada 8 22/11/2026",
     "partidos": [
      {
       "texto": "C.B.ROSER - CB ARTÉS",
       "local": "C.B.ROSER",
       "visitante": "CB ARTÉS",
-      "resultado": null,
+      "resultado": "89-57",
       "fecha": "21/11/2026",
       "hora": "20:15",
-      "campo": "CENTRE ESPORTIU MUNICIPAL ESTACIO DEL NORD. C/ Napols 42 (Barcelona)"
+      "campo": null
      },
      {
       "texto": "SANDÁ C.B. L´HOSPITALET - SUPERMERCADOS DISKONT - CB CIUTADELLA PONENT",
@@ -98,46 +30,114 @@
       "texto": "PUJOL MOLLERUSSA - OCA GLOBAL C.B. SALOU",
       "local": "PUJOL MOLLERUSSA",
       "visitante": "OCA GLOBAL C.B. SALOU",
-      "resultado": null,
+      "resultado": "73-74",
       "fecha": "21/11/2026",
       "hora": "18:30",
-      "campo": "PAVELLO MUNICIPAL DE MOLLERUSSA. C/ TARRAGONA, 15 (Mollerussa)"
+      "campo": null
      },
      {
       "texto": "CB NAVÀS VISCOLA - FUNDACION GRUPO JORGE BALONCESTO ZUERA",
       "local": "CB NAVÀS VISCOLA",
       "visitante": "FUNDACION GRUPO JORGE BALONCESTO ZUERA",
-      "resultado": null,
+      "resultado": "82-72",
       "fecha": "21/11/2026",
       "hora": "19:30",
-      "campo": "Pavelló Municipal d'Esports. C/Pau Casals s/n (Navàs)"
+      "campo": null
      },
      {
       "texto": "SD ESPANYOL BÀSQUET CORNELLÀ - LETRA CORPOREA BARBASTRO",
       "local": "SD ESPANYOL BÀSQUET CORNELLÀ",
       "visitante": "LETRA CORPOREA BARBASTRO",
-      "resultado": null,
+      "resultado": "78-79",
       "fecha": "21/11/2026",
       "hora": "18:30",
-      "campo": "PARC ESPORTIU BAIX LLOBREGAT. AV. BAIX LLOBREGAT / SORRAL (Cornellà de Llobregat)"
+      "campo": null
      },
      {
       "texto": "LA PARRÓQUIA - BÁSQUET SAMÁ - C.B.VALLS.TALLERS PABLO MARTÍNEZ",
       "local": "LA PARRÓQUIA - BÁSQUET SAMÁ",
       "visitante": "C.B.VALLS.TALLERS PABLO MARTÍNEZ",
-      "resultado": null,
+      "resultado": "53-73",
       "fecha": "21/11/2026",
       "hora": "19:45",
-      "campo": "C.E.M. ISAAC GALVEZ. RONDA IBERICA, 66 (Vilanova i la Geltrú)"
+      "campo": null
      },
      {
       "texto": "SA TINTINA CB ES CASTELL MENORCA - MONBUS - CB IGUALADA",
       "local": "SA TINTINA CB ES CASTELL MENORCA",
       "visitante": "MONBUS - CB IGUALADA",
-      "resultado": null,
+      "resultado": "93-80",
       "fecha": "21/11/2026",
       "hora": "19:30",
-      "campo": "PAVELLO ESPORTIU MUNICIPAL SERGIO LLULL. CAMI DE S'ESCOLA S/N (Castell, Es)"
+      "campo": null
+     }
+    ]
+   },
+   "proxima": {
+    "titulo": "Próxima Jornada 9 29/11/2026",
+    "partidos": [
+     {
+      "texto": "CB ARTÉS - MONBUS - CB IGUALADA",
+      "local": "CB ARTÉS",
+      "visitante": "MONBUS - CB IGUALADA",
+      "resultado": null,
+      "fecha": "28/11/2026",
+      "hora": "17:00",
+      "campo": "PAVELLO ESPORTIU D'ARTES. BARCELONA, S/N (Artés)"
+     },
+     {
+      "texto": "C.B.VALLS.TALLERS PABLO MARTÍNEZ - SA TINTINA CB ES CASTELL MENORCA",
+      "local": "C.B.VALLS.TALLERS PABLO MARTÍNEZ",
+      "visitante": "SA TINTINA CB ES CASTELL MENORCA",
+      "resultado": null,
+      "fecha": "29/11/2026",
+      "hora": "12:30",
+      "campo": "PABELLÓN JOANA BALLART. C/ VILAR, S/N (Valls)"
+     },
+     {
+      "texto": "SD ESPANYOL BÀSQUET CORNELLÀ - LA PARRÓQUIA - BÁSQUET SAMÁ",
+      "local": "SD ESPANYOL BÀSQUET CORNELLÀ",
+      "visitante": "LA PARRÓQUIA - BÁSQUET SAMÁ",
+      "resultado": null,
+      "fecha": "28/11/2026",
+      "hora": "19:00",
+      "campo": "PARC ESPORTIU BAIX LLOBREGAT. AV. BAIX LLOBREGAT / SORRAL (Cornellà de Llobregat)"
+     },
+     {
+      "texto": "FUNDACION GRUPO JORGE BALONCESTO ZUERA - LETRA CORPOREA BARBASTRO",
+      "local": "FUNDACION GRUPO JORGE BALONCESTO ZUERA",
+      "visitante": "LETRA CORPOREA BARBASTRO",
+      "resultado": null,
+      "fecha": "28/11/2026",
+      "hora": "18:00",
+      "campo": "PAB. MUNICIPAL ZUERA. DOS AGUAS, 11 (Zuera)"
+     },
+     {
+      "texto": "OCA GLOBAL C.B. SALOU - CB NAVÀS VISCOLA",
+      "local": "OCA GLOBAL C.B. SALOU",
+      "visitante": "CB NAVÀS VISCOLA",
+      "resultado": null,
+      "fecha": "29/11/2026",
+      "hora": "17:30",
+      "campo": "Pabellón Centre Salou. Calle Milá, n°3 (Salou)"
+     },
+     {
+      "texto": "SUPERMERCADOS DISKONT - CB CIUTADELLA PONENT - PUJOL MOLLERUSSA",
+      "local": "SUPERMERCADOS DISKONT - CB CIUTADELLA PONENT",
+      "visitante": "PUJOL MOLLERUSSA",
+      "resultado": null,
+      "fecha": "28/11/2026",
+      "hora": "19:30",
+      "campo": "PAVELLÓ MUNICIPAL D'ESPORTS DE CIUTADELLA (PISTA 1. CAMI VELL S/N (Ciutadella de Menorca)"
+     },
+     {
+      "texto": "C.B.ROSER - SANDÁ C.B. L´HOSPITALET",
+      "local": "C.B.ROSER",
+      "visitante": "SANDÁ C.B. L´HOSPITALET",
+      "resultado": null,
+      "fecha": "28/11/2026",
+      "hora": "20:15",
+      "campo": "CENTRE ESPORTIU MUNICIPAL ESTACIO DEL NORD. C/ Napols 42 (Barcelona)"
      }
     ]
    },
@@ -145,46 +145,46 @@
     {
      "pos": 1,
      "equipo": "OCA GLOBAL C.B. SALOU",
-     "pj": 7,
-     "pg": 6,
+     "pj": 8,
+     "pg": 7,
      "pp": 1,
-     "pf": 615,
-     "pc": 453,
-     "pts": 13,
-     "dif": "-1"
+     "pf": 689,
+     "pc": 526,
+     "pts": 15,
+     "dif": "+1"
     },
     {
      "pos": 2,
      "equipo": "CB NAVÀS VISCOLA",
-     "pj": 6,
-     "pg": 5,
+     "pj": 7,
+     "pg": 6,
      "pp": 1,
-     "pf": 465,
-     "pc": 457,
-     "pts": 11,
-     "dif": "-1"
+     "pf": 547,
+     "pc": 529,
+     "pts": 13,
+     "dif": "+1"
     },
     {
      "pos": 3,
-     "equipo": "PUJOL MOLLERUSSA",
-     "pj": 7,
+     "equipo": "SA TINTINA CB ES CASTELL MENORCA",
+     "pj": 8,
      "pg": 5,
-     "pp": 2,
-     "pf": 615,
-     "pc": 568,
-     "pts": 12,
+     "pp": 3,
+     "pf": 718,
+     "pc": 656,
+     "pts": 13,
      "dif": "+2"
     },
     {
      "pos": 4,
-     "equipo": "SD ESPANYOL BÀSQUET CORNELLÀ",
-     "pj": 6,
-     "pg": 4,
-     "pp": 2,
-     "pf": 501,
-     "pc": 428,
-     "pts": 10,
-     "dif": "+1"
+     "equipo": "PUJOL MOLLERUSSA",
+     "pj": 8,
+     "pg": 5,
+     "pp": 3,
+     "pf": 688,
+     "pc": 642,
+     "pts": 13,
+     "dif": "-1"
     },
     {
      "pos": 5,
@@ -210,91 +210,91 @@
     },
     {
      "pos": 7,
-     "equipo": "SA TINTINA CB ES CASTELL MENORCA",
+     "equipo": "SD ESPANYOL BÀSQUET CORNELLÀ",
      "pj": 7,
      "pg": 4,
      "pp": 3,
-     "pf": 625,
-     "pc": 576,
+     "pf": 579,
+     "pc": 507,
      "pts": 11,
-     "dif": "+1"
-    },
-    {
-     "pos": 8,
-     "equipo": "MONBUS - CB IGUALADA",
-     "pj": 6,
-     "pg": 3,
-     "pp": 3,
-     "pf": 447,
-     "pc": 440,
-     "pts": 9,
      "dif": "-1"
     },
     {
-     "pos": 9,
-     "equipo": "LA PARRÓQUIA - BÁSQUET SAMÁ",
-     "pj": 6,
-     "pg": 3,
-     "pp": 3,
-     "pf": 470,
-     "pc": 466,
-     "pts": 9,
-     "dif": "+3"
+     "pos": 8,
+     "equipo": "C.B.VALLS.TALLERS PABLO MARTÍNEZ",
+     "pj": 8,
+     "pg": 4,
+     "pp": 4,
+     "pf": 572,
+     "pc": 623,
+     "pts": 12,
+     "dif": "+2"
     },
     {
-     "pos": 10,
-     "equipo": "C.B.VALLS.TALLERS PABLO MARTÍNEZ",
+     "pos": 9,
+     "equipo": "MONBUS - CB IGUALADA",
      "pj": 7,
      "pg": 3,
      "pp": 4,
-     "pf": 499,
-     "pc": 570,
+     "pf": 527,
+     "pc": 533,
      "pts": 10,
-     "dif": "+1"
-    },
-    {
-     "pos": 11,
-     "equipo": "FUNDACION GRUPO JORGE BALONCESTO ZUERA",
-     "pj": 6,
-     "pg": 2,
-     "pp": 4,
-     "pf": 461,
-     "pc": 526,
-     "pts": 8,
      "dif": "-2"
     },
     {
-     "pos": 12,
+     "pos": 10,
+     "equipo": "LA PARRÓQUIA - BÁSQUET SAMÁ",
+     "pj": 7,
+     "pg": 3,
+     "pp": 4,
+     "pf": 523,
+     "pc": 539,
+     "pts": 10,
+     "dif": "-1"
+    },
+    {
+     "pos": 11,
      "equipo": "LETRA CORPOREA BARBASTRO",
-     "pj": 6,
-     "pg": 1,
+     "pj": 7,
+     "pg": 2,
      "pp": 5,
-     "pf": 447,
-     "pc": 515,
-     "pts": 7,
+     "pf": 526,
+     "pc": 593,
+     "pts": 9,
+     "dif": "+1"
+    },
+    {
+     "pos": 12,
+     "equipo": "FUNDACION GRUPO JORGE BALONCESTO ZUERA",
+     "pj": 7,
+     "pg": 2,
+     "pp": 5,
+     "pf": 533,
+     "pc": 608,
+     "pts": 9,
      "dif": "-3"
     },
     {
      "pos": 13,
-     "equipo": "CB ARTÉS",
-     "pj": 7,
+     "equipo": "C.B.ROSER",
+     "pj": 8,
      "pg": 1,
-     "pp": 6,
-     "pf": 475,
-     "pc": 571,
-     "pts": 8,
-     "dif": "-4"
+     "pp": 7,
+     "pf": 575,
+     "pc": 663,
+     "pts": 9,
+     "dif": "+1"
     },
     {
      "pos": 14,
-     "equipo": "C.B.ROSER",
-     "pj": 7,
-     "pg": 0,
+     "equipo": "CB ARTÉS",
+     "pj": 8,
+     "pg": 1,
      "pp": 7,
-     "pf": 486,
-     "pc": 606,
-     "pts": 7,
-     "dif": "-7"
+     "pf": 532,
+     "pc": 660,
+     "pts": 9,
+     "dif": "-5"
     }
    ],
    "club": "BARBASTRO",
