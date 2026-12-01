@@ -16,7 +16,10 @@ import urllib.request
 from datetime import datetime, timezone
 
 UA = "UBB-web/1.0 (+https://github.com/quiquegv/ubb-web)"
-BASE = "https://competiciones.feb.es/autonomicas/"
+# La federación movió esta plataforma de competiciones.feb.es a baloncestoenvivo.feb.es (nov. 2026).
+# Se prueba primero la dirección nueva y, si no responde, la antigua.
+BASES = ["https://baloncestoenvivo.feb.es/autonomicas/", "https://competiciones.feb.es/autonomicas/"]
+BASE = BASES[0]
 SALIDA = "datos/resultados.json"
 PAUSA = 1.5   # segundos entre consultas, para no saturar la web de la federación
 CLUB = "BARBASTRO"  # texto que identifica a nuestros equipos en las tablas
@@ -33,25 +36,28 @@ EQUIPOS = [
 
 
 def descargar(ruta, datos=None):
-    """Descarga una página (GET) o envía un formulario (POST). Reintenta si falla."""
+    """Descarga una página (GET) o envía un formulario (POST). Reintenta y prueba las direcciones conocidas."""
+    global BASE
     ultimo = None
     for intento in range(3):
-        time.sleep(PAUSA if intento == 0 else 5 * intento)
-        try:
-            cabeceras = {"User-Agent": UA}
-            cuerpo = None
-            if datos is not None:
-                cuerpo = urllib.parse.urlencode(datos).encode()
-                cabeceras["Content-Type"] = "application/x-www-form-urlencoded"
-            peticion = urllib.request.Request(BASE + ruta, data=cuerpo, headers=cabeceras)
-            with urllib.request.urlopen(peticion, timeout=60) as r:
-                crudo = r.read()
+        for base in [BASE] + [b for b in BASES if b != BASE]:
+            time.sleep(PAUSA if intento == 0 else 5 * intento)
             try:
-                return crudo.decode("utf-8")
-            except UnicodeDecodeError:
-                return crudo.decode("cp1252", errors="replace")
-        except Exception as e:  # noqa: BLE001
-            ultimo = e
+                cabeceras = {"User-Agent": UA}
+                cuerpo = None
+                if datos is not None:
+                    cuerpo = urllib.parse.urlencode(datos).encode()
+                    cabeceras["Content-Type"] = "application/x-www-form-urlencoded"
+                peticion = urllib.request.Request(base + ruta, data=cuerpo, headers=cabeceras)
+                with urllib.request.urlopen(peticion, timeout=60) as r:
+                    crudo = r.read()
+                BASE = base  # recuerda la dirección que funciona
+                try:
+                    return crudo.decode("utf-8")
+                except UnicodeDecodeError:
+                    return crudo.decode("cp1252", errors="replace")
+            except Exception as e:  # noqa: BLE001
+                ultimo = "%s (%s)" % (e, base)
     raise RuntimeError("no se pudo descargar %s: %s" % (ruta, ultimo))
 
 
