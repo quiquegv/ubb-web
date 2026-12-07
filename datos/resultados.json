@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-06T00:27:27Z",
- "huella": "18789c11be2c7306b51562e8174973b895e58a98d59ffd41eb466201b1ed3ca6",
+ "actualizado": "2026-12-07T00:32:56Z",
+ "huella": "942449009c4cba478dcaf0bd0fade34dbee89fd062156b1e9dc274f30aebdd51",
  "equipos": {
   "primer-equipo": {
    "competicion": "2026/2027 TERCERA FEB",
@@ -30,10 +30,10 @@
       "texto": "CB NAVÀS VISCOLA - SUPERMERCADOS DISKONT - CB CIUTADELLA PONENT",
       "local": "CB NAVÀS VISCOLA",
       "visitante": "SUPERMERCADOS DISKONT - CB CIUTADELLA PONENT",
-      "resultado": null,
+      "resultado": "91-75",
       "fecha": "06/12/2026",
       "hora": "12:00",
-      "campo": "Pavelló Municipal d'Esports. C/Pau Casals s/n (Navàs)"
+      "campo": null
      },
      {
       "texto": "LETRA CORPOREA BARBASTRO - OCA GLOBAL C.B. SALOU",
@@ -167,13 +167,13 @@
     {
      "pos": 3,
      "equipo": "CB NAVÀS VISCOLA",
-     "pj": 8,
-     "pg": 6,
+     "pj": 9,
+     "pg": 7,
      "pp": 2,
-     "pf": 642,
-     "pc": 634,
-     "pts": 14,
-     "dif": "-1"
+     "pf": 733,
+     "pc": 709,
+     "pts": 16,
+     "dif": "+1"
     },
     {
      "pos": 4,
@@ -199,17 +199,6 @@
     },
     {
      "pos": 6,
-     "equipo": "SUPERMERCADOS DISKONT - CB CIUTADELLA PONENT",
-     "pj": 8,
-     "pg": 5,
-     "pp": 3,
-     "pf": 596,
-     "pc": 561,
-     "pts": 13,
-     "dif": "+1"
-    },
-    {
-     "pos": 7,
      "equipo": "MONBUS - CB IGUALADA",
      "pj": 9,
      "pg": 5,
@@ -218,6 +207,17 @@
      "pc": 665,
      "pts": 14,
      "dif": "+2"
+    },
+    {
+     "pos": 7,
+     "equipo": "SUPERMERCADOS DISKONT - CB CIUTADELLA PONENT",
+     "pj": 9,
+     "pg": 5,
+     "pp": 4,
+     "pf": 671,
+     "pc": 652,
+     "pts": 14,
+     "dif": "-1"
     },
     {
      "pos": 8,
